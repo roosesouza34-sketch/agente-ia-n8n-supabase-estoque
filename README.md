@@ -21,3 +21,11 @@ Fluxo de automação no **n8n** integrado ao **Supabase** (projeto `ioqphmgwnepu
 2. Verifique as credenciais do **Google Gemini** e do **Supabase** nos nós correspondentes[cite: 2].
 3. Salve e mantenha o workflow **Published / Active**[cite: 2].
 4. Abra o nó **Quando uma mensagem for recebida** e copie a **Chat URL** pública para testar no telemóvel[cite: 2].
+
+5. Para aprofundar o aprendizado após concluir o fluxo base:
+
+Instrua o Agent para que ao atualizar ele verifique para qual registro deve acontecer, lembrando que podemos ter homônimos.
+Instrua o agente no System Message a sempre pedir confirmação ao usuário antes de acionar a ferramenta delete.
+Adicione a coluna estoque (int4) no Supabase e atualize as ferramentas de cadastro, consulta e atualização no n8n para gerenciar também a quantidade de itens.
+
+Ative o workflow e compartilhe a URL pública do chat para testar o agente pelo celular.
